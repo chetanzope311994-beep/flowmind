@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+venv/
+.venv/
+env/
+.env
+
+# Alembic — keep versions
+backend/alembic/versions/*.py
+!backend/alembic/versions/.gitkeep
+
+# Celery beat runtime state
+celerybeat-schedule*
+
+# Uploads
+backend/uploads/
+
+# Node
+node_modules/
+.npm
+*.tgz
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env*.local
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+*.coveragerc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
