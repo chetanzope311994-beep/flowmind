@@ -29,10 +29,11 @@ class Settings(BaseSettings):
     REFRESH_TOKEN_EXPIRE_DAYS: int = 7
 
     # AI
+    GROQ_API_KEY: str = ""
     OPENAI_API_KEY: str = ""
     ANTHROPIC_API_KEY: str = ""
-    DEFAULT_LLM_PROVIDER: str = "anthropic"
-    DEFAULT_MODEL: str = "claude-3-5-sonnet-20241022"
+    DEFAULT_LLM_PROVIDER: str = "groq"
+    DEFAULT_MODEL: str = "openai/gpt-oss-120b"
 
     # Files
     UPLOAD_DIR: str = "uploads"

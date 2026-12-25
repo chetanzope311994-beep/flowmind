@@ -32,7 +32,7 @@ flowmind/
 |-------|-----------|
 | Frontend | Next.js 14, TypeScript, Tailwind CSS, Zustand, React Query |
 | Backend | FastAPI, Python 3.11, SQLAlchemy 2 (async) |
-| AI | Anthropic Claude / OpenAI — pluggable via `DEFAULT_LLM_PROVIDER` |
+| AI | Groq (free plan, default) / Anthropic Claude / OpenAI — pluggable via `DEFAULT_LLM_PROVIDER` |
 | Queue | Celery + Redis |
 | Database | PostgreSQL 15 |
 | Auth | JWT (access + refresh tokens), bcrypt |
@@ -47,7 +47,7 @@ flowmind/
 - Docker Desktop ≥ 4.x  
 - Node.js ≥ 20 (for frontend dev)  
 - Python ≥ 3.11 (for backend dev)  
-- An Anthropic or OpenAI API key
+- A free [Groq API key](https://console.groq.com/keys) (or an Anthropic / OpenAI key)
 
 ### 1 — Clone & configure
 
@@ -58,7 +58,7 @@ cp .env.example .env
 ```
 
 Edit `.env` and fill in:
-- `ANTHROPIC_API_KEY` or `OPENAI_API_KEY`  
+- `GROQ_API_KEY` (to use Anthropic or OpenAI instead, set that key plus `DEFAULT_LLM_PROVIDER` and `DEFAULT_MODEL`)  
 - `SECRET_KEY` (generate with `openssl rand -hex 32`)  
 - Leave the rest as defaults for local development
 
